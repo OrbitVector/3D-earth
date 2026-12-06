@@ -28,8 +28,6 @@ An interactive web-based 3D Earth visualization project maintained by [OrbitVect
 ├── vite.config.ts  # Vite build configuration
 └── vercel.json     # Vercel deployment configuration
 
-# 🚀 Getting Started
-
 ## Prerequisites
 
   Node.js >= 18.x
