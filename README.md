@@ -3,8 +3,6 @@
 An interactive web-based 3D Earth visualization project maintained by [OrbitVector](https://github.com/OrbitVector).
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6.svg)
-![Vite](https://img.shields.io/badge/Vite-Build-646CFF.svg)
 
 ## ✨ Key Features
 
