@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 144,
+      "bodyTextHash": "34177e5bed1a472382c7c2c1bce22bdf67cf8396265de2b22eced072d2e5a39f",
+      "bodyTextPrefix": "地表展开中 夜色地球仪 观象 拖动旋转。点选一处，镜头会缓缓靠近。 正在自转 暂停自转 精选地点 北京 华北 京都 日本 拉萨 ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 144,
+      "bodyTextHash": "34177e5bed1a472382c7c2c1bce22bdf67cf8396265de2b22eced072d2e5a39f",
+      "bodyTextPrefix": "地表展开中 夜色地球仪 观象 拖动旋转。点选一处，镜头会缓缓靠近。 正在自转 暂停自转 精选地点 北京 华北 京都 日本 拉萨 ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
