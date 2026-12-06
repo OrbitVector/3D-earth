@@ -27,3 +27,16 @@ An interactive web-based 3D Earth visualization project maintained by [OrbitVect
 ├── startup.sh      # Quick-start shell script
 ├── vite.config.ts  # Vite build configuration
 └── vercel.json     # Vercel deployment configuration
+
+# 🚀 Getting Started
+
+## Prerequisites
+
+  Node.js >= 18.x
+  npm (or your preferred package manager)
+
+## Installation
+
+git clone [https://github.com/OrbitVector/3D-earth.git](https://github.com/OrbitVector/3D-earth.git)
+cd 3D-earth
+npm install
